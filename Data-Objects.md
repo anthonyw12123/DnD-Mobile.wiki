@@ -25,6 +25,7 @@ Characters that contain the most detail will have
 * battle things that influence battle (once-per round skills, once-per-day things, etc)
 * an experience log
 * a log of notes
+
 ## Basic FoF
 Basic FoFs will have flattened stats and reduced inventory.
 * a collection of relevant stats 
